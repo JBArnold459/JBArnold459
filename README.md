@@ -1,16 +1,16 @@
-## Hi there 👋
+# Howdy, I'm JBArnold459
 
-<!--
-**JBArnold459/JBArnold459** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer · Italian native, French speaker
 
-Here are some ideas to get you started:
+**Daily drivers:** `Python` · `Scala` · `Java & Kotlin` · `SQL` · `Kotlin` · `C++ & Python` · `Rust`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Beyond code
+
+- Into space
+- Will happily debate editor themes
+
+### About me
+
+- 🌱 Learning Polish and Spanish
+- 🔭 Currently building a side project that keeps growing
+- 🗣️ Conversational Finnish
